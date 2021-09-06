@@ -4,7 +4,7 @@
 
 ## O-GYM API Document
 
-[API 문서 바로가기](https://i5b305.p.ssafy.io/api/docs/api-doc.html)
+[API 문서 바로가기](https://kjh-sun.github.io/O-GYM/index.html)
 
 ## Prototype
 
