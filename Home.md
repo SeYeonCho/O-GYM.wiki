@@ -40,4 +40,4 @@
 
 ## 배포 문서 
 
-[배포 문서](https://lab.ssafy.com/s05-webmobile1-sub3/S05P13B305/-/blob/master/exec/%EB%B0%B0%ED%8F%AC_%EB%AC%B8%EC%84%9C.md)
+[배포 문서](https://github.com/KJH-Sun/O-GYM/blob/master/exec/%EB%B0%B0%ED%8F%AC_%EB%AC%B8%EC%84%9C.md)
