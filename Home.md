@@ -32,7 +32,7 @@
 
 ## CI/CD PipeLine
 
-[서비스 URL](https://i5b305.p.ssafy.io/)
+~~[서비스 URL]()~~ 2021.08.29로 서버 종료했습니다.
 
 ## 업무 노트
 
