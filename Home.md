@@ -20,7 +20,7 @@
 
 ## Features : 현재 구현 기능
 
-[Features 바로가기](https://lab.ssafy.com/s05-webmobile1-sub3/S05P13B305/-/wikis/Features)
+[Features 바로가기](https://github.com/KJH-Sun/O-GYM/wiki/Features)
 
 ## Issue Log
 
