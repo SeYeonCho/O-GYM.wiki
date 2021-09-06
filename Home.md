@@ -24,7 +24,7 @@
 
 ## Issue Log
 
-[Issue Log 바로가기](https://lab.ssafy.com/s05-webmobile1-sub3/S05P13B305/-/wikis/Issue-Log)
+[Issue Log 바로가기](https://github.com/KJH-Sun/O-GYM/wiki/issue-log)
 
 ## Technology used
 
