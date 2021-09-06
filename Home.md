@@ -16,7 +16,7 @@
 
 ## Usecase : 구현 기능 사전 설계
 
-[Usecase 바로가기](https://lab.ssafy.com/s05-webmobile1-sub3/S05P13B305/-/wikis/Usecase)
+[Usecase 바로가기](https://github.com/KJH-Sun/O-GYM/wiki/Usecase)
 
 ## Features : 현재 구현 기능
 
