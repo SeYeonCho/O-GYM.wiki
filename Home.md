@@ -1,6 +1,6 @@
 ## Project Information
 
-[프로젝트 정보 바로가기](https://lab.ssafy.com/s05-webmobile1-sub3/S05P13B305/-/wikis/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%A0%95%EB%B3%B4)
+[프로젝트 정보 바로가기](https://github.com/KJH-Sun/O-GYM/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%A0%95%EB%B3%B4)
 
 ## O-GYM API Document
 
